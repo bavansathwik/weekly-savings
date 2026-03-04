@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Logo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #1db954 0%, #1ed760 100%);
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .spotify-circle {
+            width: 200px;
+            height: 200px;
+            background-color: #1db954;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            margin-bottom: 30px;
+        }
+
+        .spotify-s {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 50%;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Spotify "S" made with CSS */
+        .spotify-s::before {
+            content: "♫";
+            font-size: 80px;
+            color: #1db954;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: white;
+            font-size: 48px;
+            margin-top: 0;
+            letter-spacing: 2px;
+        }
+
+        p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 16px;
+        }
+
+        /* SVG Version Below */
+        svg {
+            margin-top: 40px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="spotify-circle">
+            <div class="spotify-s"></div>
+        </div>
+        <h1>SPOTIFY</h1>
+        <p>Music for everyone</p>
+
+        <!-- SVG Spotify Logo (More Accurate) -->
+        <svg width="200" height="200" viewBox="0 0 200 200">
+            <!-- Green Circle Background -->
+            <circle cx="100" cy="100" r="100" fill="#1db954"/>
+            
+            <!-- Spotify "S" curves -->
+            <g fill="white">
+                <!-- Left curve -->
+                <path d="M 70 60 Q 65 70 70 85 Q 75 100 90 105 Q 95 107 100 105" 
+                      fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+                
+                <!-- Right curve -->
+                <path d="M 130 95 Q 135 90 130 75 Q 125 60 110 55 Q 105 53 100 55" 
+                      fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+                
+                <!-- Middle curve -->
+                <path d="M 75 125 Q 70 115 75 100 Q 80 85 100 85 Q 120 85 125 100 Q 130 115 125 125" 
+                      fill="none" stroke="white" stroke-width="8" stroke-linecap="round"/>
+            </g>
+        </svg>
+    </div>
+</body>
+</html>
